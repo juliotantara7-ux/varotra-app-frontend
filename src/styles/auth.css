@@ -1,0 +1,90 @@
+/* Container principal */
+.auth-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+/* Titre */
+.auth-container h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+/* Formulaire */
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Champs */
+.auth-container input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.auth-container input:focus {
+  border-color: #0078d7;
+  box-shadow: 0 0 6px rgba(0,120,215,0.3);
+  outline: none;
+}
+
+/* Bouton principal */
+.auth-container button[type="submit"] {
+  padding: 12px;
+  background: linear-gradient(135deg, #0078d7, #005fa3);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.auth-container button[type="submit"]:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #005fa3, #004080);
+}
+
+/* Lien vers inscription */
+.auth-container p {
+  margin-top: 20px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #0078d7;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.link-btn:hover {
+  color: #005fa3;
+  text-decoration: underline;
+}
+
+
+.error-message {
+  color: #dc2626;
+  margin-top: 10px;
+}
+
+.success-message {
+  color: #16a34a;
+  margin-top: 10px;
+}

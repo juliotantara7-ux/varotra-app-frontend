@@ -1,0 +1,14 @@
+src/
+ ├── app/
+ │     store.ts
+ │
+ ├── features/auth/
+ │     authSlice.ts
+ │     authAPI.ts
+ │
+ ├── pages/
+ │     Login.tsx
+ │     Register.tsx
+ │
+ ├── routes/
+ │     ProtectedRoute.tsx

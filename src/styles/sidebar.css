@@ -1,0 +1,110 @@
+/* ===============================
+   📂 Sidebar professionnelle
+   =============================== */
+
+.sidebar {
+  position: fixed;                 /* La sidebar reste fixée sur le côté de l’écran */
+  top: 60px;                       /* Décalée de 60px pour ne pas recouvrir la navbar */
+  left: 0;                         /* Collée à gauche de l’écran */
+  width: 240px;                    /* Largeur fixe de la sidebar */
+  height: calc(100vh - 60px);      /* Hauteur totale de l’écran moins la navbar */
+  background-color: #ffffff;       /* Fond blanc */
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.08); /* Ombre légère à droite */
+  padding: 20px 0;                 /* Espacement interne en haut et en bas */
+  transition: transform 0.3s ease; /* Animation douce lors de l’ouverture/fermeture */
+  z-index: 900;                    /* Priorité d’affichage au-dessus du contenu */
+}
+
+/* Sidebar fermée */
+.sidebar.closed {
+  transform: translateX(-100%);    /* Décale complètement la sidebar hors de l’écran */
+}
+
+/* Sidebar ouverte */
+.sidebar.open {
+  transform: translateX(0);        /* Ramène la sidebar visible à gauche */
+}
+
+/* Liste */
+.sidebar ul {
+  list-style: none;                /* Supprime les puces de liste */
+  padding: 0;                      /* Supprime le padding par défaut */
+  margin: 0;                       /* Supprime la marge par défaut */
+}
+
+/* Élément */
+.sidebar li {
+  margin-bottom: 6px;              /* Espacement entre chaque élément de la liste */
+}
+
+/* Lien */
+.sidebar a {
+  display: flex;                   /* Les liens utilisent flexbox (utile si icône + texte) */
+  align-items: center;             /* Centre verticalement le contenu du lien */
+  padding: 12px 20px;              /* Espacement interne du lien */
+  text-decoration: none;           /* Supprime le soulignement */
+  color: #1f2937;                  /* Texte gris foncé */
+  font-size: 0.95rem;              /* Taille du texte */
+  font-weight: 500;                /* Texte semi-bold */
+  border-radius: 8px;              /* Coins arrondis */
+  margin: 0 10px;                  /* Espacement horizontal entre les liens */
+  transition: background-color 0.2s, color 0.2s; /* Animation douce sur couleur */
+}
+
+/* Hover */
+.sidebar a:hover {
+  background-color: #e8f0fe;       /* Fond bleu clair au survol */
+  color: #1976d2;                  /* Texte bleu au survol */
+}
+
+/* Lien actif (si tu ajoutes NavLink plus tard) */
+.sidebar a.active {
+  background-color: #34495e;       /* Fond gris foncé pour lien actif */
+  color: #ffffff;                  /* Texte blanc pour lien actif */
+}
+
+/* ===============================
+   🌙 Mode sombre (optionnel)
+   =============================== */
+.dark-theme .sidebar {
+  background-color: #232d42;       /* Fond sombre pour la sidebar */
+}
+
+.dark-theme .sidebar a {
+  color: #f3f4f6;                  /* Texte clair pour les liens */
+}
+
+.dark-theme .sidebar a:hover {
+  background-color: #276fc2;       /* Fond bleu foncé au survol */
+}
+
+.dark-theme .sidebar a.active {
+  background-color: #276fc2;       /* Fond bleu foncé pour lien actif */
+}
+.icon {
+  display: flex;
+  align-items: center;
+}
+
+.sidebar.closed .label {
+  display: none;
+}
+
+/*********/
+
+
+/* bas sidebar */
+.sidebar-user {
+  padding: 15px;
+  border-top: 1px solid #eee;
+  text-align: center;
+}
+
+.sidebar-username {
+  font-weight: bold;
+}
+
+.sidebar-role {
+  font-size: 12px;
+  color: gray;
+}
