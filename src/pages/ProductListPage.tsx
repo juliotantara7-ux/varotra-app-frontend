@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { fetchStocks } from "../features/stock/stockSlice1";
+import { fetchStocks } from "../features/stock/stockSlice";
 import { addToCart } from "../features/cart/cartSlice";
 import type { RootState, AppDispatch } from "../store";
 import "../styles/prodpageliste.css";

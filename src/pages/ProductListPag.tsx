@@ -9,7 +9,7 @@ import {
   removeFromCart,
   updateCartQty,
   clearCart,
-} from "../features/stock/stockSlice1";
+} from "../features/stock/stockSlice";
 import type { RootState, AppDispatch } from "../store";
 import { apiCreateCommande, apiValidateCommande } from "../features/commande/commandeApi";
 import "../styles/ProductListPage.css";

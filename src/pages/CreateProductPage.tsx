@@ -1,7 +1,7 @@
 // src/pages/CreateProductPage.tsx
 import React, { useState, useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { createStock, clearMessages } from "../features/stock/stockSlice1";
+import { createStock, clearMessages } from "../features/stock/stockSlice";
 import type { AppDispatch, RootState } from "../store";
 import "../styles/CreateProductPage.css";
 

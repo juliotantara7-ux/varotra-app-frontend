@@ -1,0 +1,27 @@
+.dashboard{
+  padding:40px;
+}
+
+.dashboard-charts{
+  display:flex;
+  gap:40px;
+  margin-top:40px;
+}
+
+.ca-overview{
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  width:300px;
+}
+
+.ca-overview h2{
+  margin-bottom:10px;
+}
+
+.ca-overview p{
+  font-size:28px;
+  font-weight:bold;
+  color:#1976d2;
+}

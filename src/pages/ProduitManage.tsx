@@ -1,7 +1,7 @@
 // src/pages/ProduitManage.tsx
 import React, { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { fetchStocks, deleteStock, updateStock } from "../features/stock/stockSlice1";
+import { fetchStocks, deleteStock, updateStock } from "../features/stock/stockSlice";
 import type { RootState, AppDispatch } from "../store";
 import "../styles/Prodmanage.css";
 

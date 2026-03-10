@@ -2,7 +2,7 @@
    🌟 Page d'accueil
    =============================== */
 .home-container {
-  background-image: url("../assets/images/Hotel.png"); /* ✅ image stockée dans assets/images */
+  background-image: url("../assets/images/hotel2.jpg"); /* ✅ image stockée dans assets/images */
   background-size: cover;
   background-position: center;
   height: 100vh;

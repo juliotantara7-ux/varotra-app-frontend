@@ -17,7 +17,9 @@ import AdminDashboardPage from "./pages/AdminDashboardPage";
 import ProduitManage from "./pages/ProduitManage";
 import CartPage from "./pages/CartPage";
 import ProductListPage from "./pages/ProductListPage";
-import AdminHome from "./pages/AdminHome";
+import StatDashboard from "./pages/StatDashboard";
+
+
 
 
 
@@ -105,7 +107,7 @@ function App() {
             path="/admin/home"
             element={
               <ProtectedRoute roles={["admin"]}>
-                <AdminHome></AdminHome>
+                <StatDashboard></StatDashboard>
               </ProtectedRoute>
             }
           />

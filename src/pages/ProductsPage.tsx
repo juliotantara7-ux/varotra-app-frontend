@@ -4,7 +4,7 @@
 import { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import type { AppDispatch, RootState } from "../store";
-import { fetchStocks } from "../features/stock/stockSlice1";
+import { fetchStocks } from "../features/stock/stockSlice";
 import { apiCreateCommande, apiValidateCommande } from "../features/commande/commandeApi";
 
 interface Stock {

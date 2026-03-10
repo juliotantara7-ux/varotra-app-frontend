@@ -1,16 +1,67 @@
-import { api } from "../interceptor/interceptor";
+// src/features/stats/statsApi.ts
 
-export const getDailyRevenue = async () => {
-  const res = await api.get("/stats/daily");
-  return res.data;
-};
+const API_URL = "http://localhost:3000/api";
 
-export const getMonthlyRevenue = async () => {
-  const res = await api.get("/stats/monthly");
-  return res.data;
-};
+// ─── Types exportés ───────────────────────────────────────
+export interface CaMensuelItem {
+  mois: number;
+  ca: number;
+}
 
-export const getYearlyRevenue = async () => {
-  const res = await api.get("/stats/yearly");
-  return res.data;
-};
+export interface CaAnnuelItem {
+  annee: number;
+  ca: number;
+}
+
+export interface CaProduitItem {
+  id: number;
+  productName: string;
+  price: number;
+  ca: number;
+  quantiteVendue: number;
+}
+
+export interface StatsData {
+  caGlobal: number;
+  caAnnuel: CaAnnuelItem[];
+  caMensuel: CaMensuelItem[];
+  caParProduit: CaProduitItem[];
+  anneeActuelle: number;
+}
+
+export interface CaAnneeData {
+  annee: number;
+  caTotal: number;
+  caMensuel: CaMensuelItem[];
+}
+
+// ─── Helper headers ───────────────────────────────────────
+function getHeaders(): HeadersInit {
+  const token = localStorage.getItem("token");
+  return {
+    "Content-Type": "application/json",
+    ...(token ? { Authorization: `Bearer ${token}` } : {}),
+  };
+}
+
+// ─── Fetch CA global + mensuel + annuel + par produit ─────
+export async function fetchCAAll(): Promise<StatsData> {
+  const res = await fetch(`${API_URL}/stats/ca`, { headers: getHeaders() });
+  if (!res.ok) {
+    const msg = await res.text();
+    throw new Error(`fetchCAAll [${res.status}] : ${msg}`);
+  }
+  return res.json();
+}
+
+// ─── Fetch CA mensuel d'une année précise ─────────────────
+export async function fetchCAByAnnee(annee: number): Promise<CaAnneeData> {
+  const res = await fetch(`${API_URL}/stats/ca/annee/${annee}`, {
+    headers: getHeaders(),
+  });
+  if (!res.ok) {
+    const msg = await res.text();
+    throw new Error(`fetchCAByAnnee [${res.status}] : ${msg}`);
+  }
+  return res.json();
+}
