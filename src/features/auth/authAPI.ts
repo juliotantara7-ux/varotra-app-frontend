@@ -18,10 +18,12 @@ import axios, { type AxiosInstance } from "axios";
 // Avantage : toutes les requêtes de ce fichier auront automatiquement
 // la bonne baseURL sans avoir à la répéter à chaque appel
 const apiAuth: AxiosInstance = axios.create({
-  baseURL: "http://localhost:3000/api/auth",
+   baseURL: `${import.meta.env.VITE_API_URL}/auth`,
   // Toutes les requêtes seront préfixées par cette URL
   // Ex: apiAuth.post("/login") → POST http://localhost:3000/api/auth/login
 });
+
+
 
 // ============================================================
 // FONCTION LOGIN
